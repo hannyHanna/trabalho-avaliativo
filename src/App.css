@@ -1,38 +1,110 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("./../public/imagem.webp");/*marian que fez(tentou explicar),tentar entender depois*/
+  background-size: cover;
+  background-position: center 20%;
+  background-repeat: no-repeat;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  padding: 40px;
+}
+
+/*caixa reutilizada se n funcionar lasco*/
+
+.caixa{
+  width: 1200px; /* caixa maior */
+  min-height: 700px;
+  background-color: white;
+  padding: 50px;
+  border-radius: 24px;
+  box-shadow: 0px 8px 25px rgba(37, 35, 35, 0.438);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.caixa:hover{
+  transform: translateY(-5px);
+}
+.titulo{
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+}
+.titulo h1{
+  color: #000000;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+
+
+
+h2{font-size: medium;
+  font-family:sans-serif; 
+  background: linear-gradient(to right, #9e5705, #ff7038);
   color: white;
+  padding: 18px;
+  border-radius: 18px;
+  font-size: 28px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
 }
 
-.App-link {
-  color: #61dafb;
+
+
+h5{
+  font-size: medium;
+  color: #1a1919;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  padding: 0 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+/* bomba dos cartoes n mexer*/
+
+.cards{
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+ margin-top: 40px;
+}
+
+
+/*botao n apagar*/
+
+button{
+  background: linear-gradient(to right, #945a19, #b36627);
+  color: white;
+  border: none;
+  padding: 13px 40px;
+  border-radius: 30px;
+  margin-top: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+
+  box-shadow: 0px 4px 12px rgba(255, 210, 152, 0.644);
+}
+/* corzinha*/
+button:hover{
+  transform: scale(1.05);
+
+  box-shadow: 0px 6px 18px rgba(102, 73, 41, 0.993);
+}
+
+.cards{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  margin-top: 40px;
 }
